@@ -58,7 +58,7 @@
     "@types/react-dom": "*",
     "eslint": "*",
     "eslint-config-custom": "*",
-    "storybook": "8.6.12",
+    "storybook": "8.6.15",
     "tsconfig": "*",
     "type-fest": "4.39.1",
     "typescript": "*",
