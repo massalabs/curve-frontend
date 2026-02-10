@@ -62,6 +62,6 @@
     "pinst": "^3.0.0",
     "tsconfig": "*",
     "typescript": "*",
-    "webpack": "^5.98.0"
+    "webpack": "^5.104.1"
   }
 }
